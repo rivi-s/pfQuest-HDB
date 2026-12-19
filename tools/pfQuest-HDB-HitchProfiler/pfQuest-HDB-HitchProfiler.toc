@@ -1,6 +1,7 @@
 ## Interface: 11200
 ## Title: pfQuest HDB Hitch Profiler
 ## Notes: Temporary low-noise frame and callback timing instrumentation
+## Notes-ruRU: Временная диагностика времени кадров и обратных вызовов с минимальным выводом
 ## Dependencies: pfQuest
 ## OptionalDeps: pfQuest-turtle,pfQuest-HearthDB,pfQuest-HearthDB-turtle
 
